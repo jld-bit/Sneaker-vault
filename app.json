@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Sneaker Vault",
+    "slug": "sneaker-vault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "bundleIdentifier": "com.poppyseedla.sneakervault",
+      "supportsTablet": true,
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.poppyseedla.sneakervault",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#ffffff"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "description": "Sneaker inventory",
+    "extra": {
+      "eas": {
+        "projectId": "ec4988cf-17b7-44bc-898a-b6336c69f7bc"
+      }
+    }
+  }
+}
